@@ -34,19 +34,7 @@ async function PropertyPage({ params }) {
 
       <SearchBar />
 
-      {/* <!-- Property Header Image --> */} 
-       {/* <section>
-        <div className="container-xl m-auto">
-          <div className="grid grid-cols-1">
-            <img
-              src={`/images/properties/${property.images[0]}`}
-              alt=""
-              className="object-cover h-100 w-full"
-              width="1800"
-            />
-          </div>
-        </div>
-      </section> */}
+     
      <HeaderImage image={propertyDoc.images?.[0]} />
       {/* <!-- Go Back --> */}
       <section>
