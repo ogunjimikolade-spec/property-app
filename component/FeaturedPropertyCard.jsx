@@ -13,11 +13,11 @@ const FeaturedPropertyCard = ({ property }) => {
   const { rates } = property;
   const rateDisplay = () => {
     if (rates?.monthly) {
-      return `N${rates.monthly}/mon`;
+      return `QR${rates.monthly}/mon`;
     } else if (rates?.weekly) {
-      return `N${rates.weekly}/wk`;
+      return `QR${rates.weekly}/wk`;
     } else if (rates?.nightly) {
-      return `N${rates.nightly}/night`;
+      return `QR${rates.nightly}/night`;
     }
   };
   return (
