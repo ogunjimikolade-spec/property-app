@@ -73,7 +73,7 @@ async function PropertyPage({ params }) {
                      {
                       property.rates.nightly ? (
                         <div className="text-2xl font-bold text-blue-500">
-                      N{property.rates.nightly.toLocaleString()}
+                      Qr{property.rates.nightly.toLocaleString()}
                     </div>
                       ) : (
                         <FaTimes className=" text-red-700"/>
@@ -86,7 +86,7 @@ async function PropertyPage({ params }) {
                     {
                       property.rates.weekly ? (
                         <div className="text-2xl font-bold text-blue-500">
-                      N{property.rates.weekly.toLocaleString()}
+                      Qr{property.rates.weekly.toLocaleString()}
                     </div>
                       ) : (
                         <FaTimes className=" text-red-700"/>
@@ -99,7 +99,7 @@ async function PropertyPage({ params }) {
                     {
                       property.rates.monthly ? (
                        <div className="text-2xl font-bold text-blue-500">
-                      N{property.rates.monthly.toLocaleString()}
+                      Qr{property.rates.monthly.toLocaleString()}
                     </div>
                       ) : (
                         <FaTimes className=" text-red-700"/>     
