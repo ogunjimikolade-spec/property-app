@@ -14,11 +14,11 @@ const PropertyCard = ({ property }) => {
 
   const rateDisplay = () => {
     if (rates.monthly) {
-      return `Qr${rates.monthly}/mon`;
+      return `QAR${rates.monthly}/mon`;
     } else if (rates.weekly) {
-      return `Qr${rates.weekly}/wk`;
+      return `QAR${rates.weekly}/wk`;
     } else if (rates.nightly) {
-      return `Qr${rates.nightly}/night`;
+      return `QAR${rates.nightly}/night`;
     }
   };
   return (

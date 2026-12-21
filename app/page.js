@@ -4,10 +4,9 @@ import Hero from "@/component/Hero";
 import InfoBoxes from "@/component/InfoBoxes";
 import HomeProperties from "@/component/HomeProperties";
 import connectDB from "@/config/database";
-import Pagination from "@/component/Pagination";
 import FeaturedProperties from "@/component/FeaturedProperties";
 
-
+export const dynamic = "force-dynamic";
 connectDB();
 
 export default function HomePage() {
@@ -17,7 +16,7 @@ export default function HomePage() {
       <InfoBoxes/>
       <FeaturedProperties/>
       <HomeProperties/>
-      <Pagination page={1} pageSize={2} totalItems={6} />
+    
     </div>
   )
 }
